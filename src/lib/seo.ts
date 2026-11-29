@@ -55,7 +55,6 @@ export function pageMetadata(page: {
   /** The title already contains the site name, so use it as-is. */
   absoluteTitle?: boolean;
 }): Metadata {
-
   const fullTitle = page.absoluteTitle ? page.title : withSiteName(page.title, page.siteName);
     return {
     title: page.absoluteTitle ? { absolute: page.title } : page.title,
